@@ -14,23 +14,24 @@ public class Problema02 {
      * @param args the command line arguments
      */
     public static void main(String[] args) {
+        // TODO code application logic here
 
         double fahrenheit = 20;
         double celsius;
-        String cadena = "";
+        String cadenaFinal = "";
 
         for (int i = 0; i <= 20; i++) {
 
             celsius = (fahrenheit - 32) * 5 / 9;
 
-            cadena = String.format("%sOperación(%d) "
-                    + "Fahrenheit: %.2f ===> Celcius: %.2f\n",
-                    cadena, i, fahrenheit, celsius);
+            cadenaFinal = String.format("%sOperación(%d) Fahrenheit: %.2f ===> Celcius: %.2f\n",
+                    cadenaFinal, i, fahrenheit, celsius);
 
             fahrenheit = fahrenheit + 4;
         }
 
-        System.out.printf("%s", cadena);
+        System.out.printf("%s", cadenaFinal);
+
     }
 
 }
