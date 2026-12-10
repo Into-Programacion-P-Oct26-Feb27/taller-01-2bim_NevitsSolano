@@ -1,3 +1,5 @@
+INTEGRANTES: Stiven Solano - Camilo Alarcón.
+
 # taller08-2bim
 
 ### Problema01 (for)
